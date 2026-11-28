@@ -94,7 +94,7 @@ window.SNEAKER_VISUAL={
   if(!scene||!catalog)return;
   const node=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el;};
   const products=new Map(catalog.map(p=>[p.id,p])),sizes=new Map(),labels=[];
-  const storageKey='lastdept.sneakers.bag.v1';
+  const storageKey='stride.sneakers.bag.v1';
   let active=null,bag=[],addTimer;
   try{
     const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');
@@ -212,7 +212,7 @@ window.SNEAKER_VISUAL={
   function hide(){resetAdd();panel.hidden=true;panel.classList.remove('ready');active=null;hover(null);more.open=false;if(!bagPanel.hidden)closeBag();}
   function stage(n){
     const p=products.get(n);if(!p)return;
-    active=n;kicker.textContent=`LAST DEPT. / ${String(n).padStart(2,'0')}`;title.textContent=p.name;description.textContent=p.description;color.textContent=p.color;price.textContent=priceText(p);design.textContent=p.details;selection.textContent='';more.open=false;
+    active=n;kicker.textContent=`STRIDE / ${String(n).padStart(2,'0')}`;title.textContent=p.name;description.textContent=p.description;color.textContent=p.color;price.textContent=priceText(p);design.textContent=p.details;selection.textContent='';more.open=false;
     sizeSelect.replaceChildren();const placeholder=node('option','','Select a size');placeholder.value='';placeholder.disabled=true;placeholder.selected=true;sizeSelect.append(placeholder);
     for(const size of p.sizes){const option=node('option','',`EU ${sizeText(size)}`);option.value=String(size);sizeSelect.append(option);}
     resetAdd();add.disabled=true;if(sizes.has(n))selectSize(sizes.get(n));plane.scrollTop=0;hover(null);

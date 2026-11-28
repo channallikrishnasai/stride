@@ -1,18 +1,18 @@
-# LAST DEPT.
+# STRIDE
 
-A footwear store concept: a lit wall of ten sneakers. Pick a pair to bring it into a close-up with a camera move, then add it to the bag.
+A footwear store concept. A lit wall holds ten sneakers. Pick a pair and the camera moves in for a close-up, then add it to your bag.
 
 ## Features
 
 - **Lit shelf** of ten silhouettes, each with its own colour and price.
-- **Camera move** when you open a pair, forward and reverse.
-- **Bag counter** in the header.
-- **Studio notes** dialog.
-- **Prices in rupees (₹).** Checkout is not implemented.
+- **Camera move** into a close-up, forward and reverse.
+- **Bag** in the header with a live item count.
+- **Studio notes** panel with the store's story.
+- **Prices in rupees (₹).** Checkout is a demo and is not connected to payments.
 
 ## Run it
 
-Requires Node.js 18 or newer. No dependencies to install.
+Requires Node.js 18 or newer. There is nothing to install.
 
 ```
 npm start
@@ -24,13 +24,15 @@ Then open http://localhost:3002. Set `PORT` to use another port.
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The page markup. |
+| `index.html` | Page markup. |
 | `product-scene.css` | Layout and styles. |
-| `storefront-v20.js` | Shelf, product and bag logic. |
-| `media-v15/`, `media-v18/` | Wall images, detail images, thumbnails and camera videos. |
+| `storefront-v20.js` | Shelf, product, camera and bag logic. |
+| `media-v15/`, `media-v18/` | Wall images, close-ups, thumbnails and camera videos. |
+| `led_1.png` … `led_10.png` | Lamp images for the shelf lights. |
 | `zonas.json` | Hit zones for the shelf. |
 | `server.js` | Small static server with range-request support for video. |
 
 ## Notes
 
-- Phone-sized detail images are not included, so phone layouts will miss some pictures.
+- Phone-sized close-ups are not included, so on phones some pictures will be missing.
+- Video is large; the first visit to a pair takes a moment to load.
