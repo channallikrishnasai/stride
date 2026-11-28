@@ -1,38 +1,64 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LAST DEPT. · Footwear</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#242321">
+<meta name="description" content="Footwear store website concept by Ascenta Studio: browse a lit wall of sneakers and open each pair. Open the live site.">
+<!-- seo-demo -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascenta Studio">
+<meta property="og:title" content="LAST DEPT.: Footwear store website concept by Ascenta Studio">
+<meta property="og:description" content="Footwear store website concept by Ascenta Studio: browse a lit wall of sneakers and open each pair. Open the live site.">
+<meta property="og:url" content="https://ascentastudio.com/last-dept/">
+<meta property="og:image" content="https://ascentastudio.com/assets/work_last-dept_2264.webp">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo-demo -->
+<title>LAST DEPT.: Footwear store website concept by Ascenta Studio</title>
+<link rel="icon" type="image/svg+xml" href="last-dept-mark.svg">
+<link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="media-v18/mobile-wall.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="media-v18/mobile-lights.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="stylesheet" href="product-scene.css?v=20">
+<link rel="canonical" href="https://ascentastudio.com/last-dept/">
 </head>
 <body>
-  <header class="nav">
-    <a class="logo" href="#">LAST DEPT.</a>
-    <nav>
-      <a href="#collection" class="active">Collection</a>
-      <a href="#studio">Studio</a>
-    </nav>
-    <button id="bag" class="bag">Bag <span>0</span></button>
-  </header>
-
-  <section class="hero">
-    <p class="kicker">FOOTWEAR / SERIES 01</p>
-    <h1>A different perspective.</h1>
-  </section>
-
-  <main id="collection" class="shelf"></main>
-
-  <section class="detail" id="detail" aria-live="polite">
-    <p id="detail-name">Select a pair</p>
-    <button id="add" disabled>Add to bag</button>
-  </section>
-
-  <footer id="studio" class="foot">
-    <span>© 2026 LAST DEPT. Concept store.</span>
-    <span>Names and prices are for demonstration.</span>
-  </footer>
-
-  <script src="app.js"></script>
+<a class="skip-link" href="#scene">Skip to the collection</a>
+<header class="site-header">
+ <a class="brand" href="index.html?v=20" aria-label="LAST DEPT. - Back to collection">
+  <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 3v26h10M16 3h5l8 8v10l-8 8h-5V3Z"/></svg>
+  <span>LAST DEPT<span class="brand-dot">.</span></span>
+ </a>
+ <nav class="site-nav" aria-label="Main navigation">
+  <span class="nav-collection"><a href="#scene" id="details" aria-current="page">Collection <span class="nav-count">01</span></a><button id="back" hidden><span aria-hidden="true">←</span> Collection</button></span>
+  <button data-studio-open>Studio</button>
+ </nav>
+ <div class="header-actions" id="header-actions"></div>
+</header>
+<main class="scene" id="scene" tabindex="-1" aria-label="LAST DEPT. footwear collection">
+ <picture><source media="(max-width:760px)" srcset="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
+ <img class="wall" src="media-v15/wall-1920.webp" srcset="media-v15/wall-1920.webp 1920w, media-v15/wall-3200.webp 3200w" sizes="100vw" fetchpriority="high" alt="Ten original footwear designs displayed on glass shelves against a dark grey wall"></picture>
+ <div class="collection-intro"><p>FOOTWEAR / SERIES 01</p><h1>A different perspective.</h1></div>
+ <nav class="collection-index" aria-label="Choose a silhouette"><div class="index-heading"><span>SELECT A SILHOUETTE</span><span>01—10</span></div><div class="index-designs"></div></nav>
+ <video class="camera" id="forward" muted playsinline preload="none" hidden></video>
+ <video class="camera" id="reverse" muted playsinline preload="none" hidden></video>
+ <div class="detail-frame" id="destination" hidden></div>
+</main>
+<footer class="site-footer">
+ <span class="footer-edition"><span class="live-dot" aria-hidden="true"></span> SERIES 01 <span class="footer-divider">/</span> 10 SILHOUETTES</span>
+ <p id="status" role="status">Hover to illuminate. Select to explore.</p>
+ <button data-studio-open>About this store <span aria-hidden="true">↗</span></button>
+</footer>
+<dialog class="studio-dialog" id="studio-dialog" aria-labelledby="studio-title">
+ <button class="studio-close" aria-label="Close studio notes">Close <span aria-hidden="true">×</span></button>
+ <p class="studio-kicker">LAST DEPT. / STUDIO NOTES</p>
+ <h2 id="studio-title">A study in form.<br>A different perspective.</h2>
+ <p>Ten original silhouettes. One shared space. A collection of textures, proportions and unexpected details, made to be explored up close.</p>
+ <div class="studio-facts"><span>01 / EXPLORE THE WALL</span><span>02 / FIND YOUR SILHOUETTE</span><span>03 / MAKE IT YOURS</span></div>
+ <p class="studio-disclosure">LAST DEPT. is a concept store. Product names and prices are for demonstration. Checkout is unavailable.</p>
+ <button class="studio-explore">Explore the collection <span aria-hidden="true">↗</span></button>
+</dialog>
+<script defer src="storefront-v20.js?v=20seo20261105"></script>
 </body>
 </html>
