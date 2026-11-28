@@ -94,7 +94,7 @@ window.SNEAKER_VISUAL={
   if(!scene||!catalog)return;
   const node=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el;};
   const products=new Map(catalog.map(p=>[p.id,p])),sizes=new Map(),labels=[];
-  const storageKey='ascenta.sneakers.bag.v1';
+  const storageKey='lastdept.sneakers.bag.v1';
   let active=null,bag=[],addTimer;
   try{
     const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');

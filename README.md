@@ -1,17 +1,36 @@
 # LAST DEPT.
 
-Concept footwear store website: a lit wall of ten sneakers, each one opens into a close-up with a camera move.
+A footwear store concept: a lit wall of ten sneakers. Pick a pair to bring it into a close-up with a camera move, then add it to the bag.
 
-This copy matches the live page at https://ascentastudio.com/last-dept/: the same HTML, scripts, styles, videos and images, under the same paths. Prices are shown in rupees (INR) for demonstration.
+## Features
+
+- **Lit shelf** of ten silhouettes, each with its own colour and price.
+- **Camera move** when you open a pair, forward and reverse.
+- **Bag counter** in the header.
+- **Studio notes** dialog.
+- **Prices in rupees (₹).** Checkout is not implemented.
 
 ## Run it
+
+Requires Node.js 18 or newer. No dependencies to install.
 
 ```
 npm start
 ```
 
-Then open http://localhost:3002 (set `PORT` to change it). The server has no dependencies and supports range requests for the videos.
+Then open http://localhost:3002. Set `PORT` to use another port.
+
+## Project layout
+
+| Path | What it is |
+| --- | --- |
+| `index.html` | The page markup. |
+| `product-scene.css` | Layout and styles. |
+| `storefront-v20.js` | Shelf, product and bag logic. |
+| `media-v15/`, `media-v18/` | Wall images, detail images, thumbnails and camera videos. |
+| `zonas.json` | Hit zones for the shelf. |
+| `server.js` | Small static server with range-request support for video. |
 
 ## Notes
 
-- Desktop assets only. Phone-sized detail images (`mobile-detail-*`) are not included, so phone layouts will miss some pictures.
+- Phone-sized detail images are not included, so phone layouts will miss some pictures.
