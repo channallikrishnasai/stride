@@ -241,7 +241,7 @@ function prepare(n){
   if(prepared===n&&destination.dataset.viewShoe===String(n))return;
   prepared=n;SNEAKER_GEOMETRY.mount(destination,n);
   const trip=window.SNEAKER_LED_CAMERAS?.[n];
-  const deliveryWidth=innerWidth*devicePixelRatio>1920?3840:1920;
+  const deliveryWidth=innerWidth*Math.min(devicePixelRatio,2)>3000?3840:1920; // 2560px 60fps decode stuttered on ordinary retina laptops; keep it for very large screens
   for(const [video,key] of [[forward,'forward'],[reverse,'reverse']]){
     video.pause();video.hidden=true;video.preload=key==='reverse'?'none':'auto';
     if(trip){video.src=`media-v15/camera-${String(n).padStart(2,'0')}-${key}-${deliveryWidth}.mp4`;video.load();}else{video.removeAttribute('src');video.load();}
